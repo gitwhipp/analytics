@@ -5,8 +5,7 @@
 (function () {
 
     // ===== CONFIG =====
-    const endpoint = "../inc/visitorLogger.php";
-    const DEBUG = false;
+    const endpoint = (document.currentScript?.dataset?.analyticsBase || "/analytics") + "/inc/visitorLogger.php";    const DEBUG = false;
     // ==================
 
     function dlog(...args) {
